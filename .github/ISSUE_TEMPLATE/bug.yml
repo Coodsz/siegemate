@@ -1,0 +1,16 @@
+name: Bug report
+description: Report a reproducible problem with Siegemate
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the version and the steps that trigger the problem. Leave out credentials and personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

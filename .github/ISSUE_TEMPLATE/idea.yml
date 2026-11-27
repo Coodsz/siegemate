@@ -1,0 +1,10 @@
+name: Feature request
+description: Suggest an improvement to Siegemate
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: Describe what you are trying to accomplish and where you get stuck.
+    validations:
+      required: true
